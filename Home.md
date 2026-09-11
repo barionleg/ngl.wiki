@@ -45,4 +45,10 @@ https://link.springer.com/article/10.1186/s13321-017-0225-z
 <img width="601" height="426" alt="image" src="https://github.com/user-attachments/assets/f15d655d-1624-49d3-89f5-88593d580fc1" />
 
 
+https://barionleg.github.io/ngl/examples/smiles.html?smiles=CCO&rflp=&brot=&_=1789132870138
+
+
+<img width="943" height="461" alt="image" src="https://github.com/user-attachments/assets/fd8c76fc-7573-4c7c-99dc-daccd4316ab3" />
+
+
 
