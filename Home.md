@@ -40,6 +40,9 @@ https://nglviewer.org/ngl/api/index.html
 
 https://rcsb.org/3d-view/4ZWJ
 
+https://link.springer.com/article/10.1186/s13321-017-0225-z
+
+<img width="601" height="426" alt="image" src="https://github.com/user-attachments/assets/f15d655d-1624-49d3-89f5-88593d580fc1" />
 
 
 
