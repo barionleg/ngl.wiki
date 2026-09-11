@@ -2,6 +2,11 @@
 
 
 
+https://barionleg.github.io/ngl/examples/webapp.html
+
+<img width="960" height="438" alt="image" src="https://github.com/user-attachments/assets/a63c478e-9411-46ee-9533-a792d4c91a52" />
+
+
 
 https://codepen.io/barionleg/pen/rayLbmY
 
